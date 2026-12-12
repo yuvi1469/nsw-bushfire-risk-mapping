@@ -1,0 +1,194 @@
+validation subset: 2,000,000 rows, 17,149 fire
+seed 20261117: pretrain + fine-tune
+  layer 18->32 epoch 1: train 0.6592, holdout 0.3745
+  layer 18->32 epoch 2: train 0.2481, holdout 0.1534
+  layer 18->32 epoch 3: train 0.1131, holdout 0.0788
+  layer 18->32 epoch 4: train 0.0691, holdout 0.0525
+  layer 18->32 epoch 5: train 0.0511, holdout 0.0391
+  layer 18->32 epoch 6: train 0.0412, holdout 0.0311
+  layer 18->32 epoch 7: train 0.0346, holdout 0.0253
+  layer 18->32 epoch 8: train 0.0297, holdout 0.0209
+  layer 18->32 epoch 9: train 0.0257, holdout 0.0174
+  layer 18->32 epoch 10: train 0.0227, holdout 0.0146
+  layer 18->32 epoch 11: train 0.0202, holdout 0.0123
+  layer 18->32 epoch 12: train 0.0182, holdout 0.0103
+  layer 18->32 epoch 13: train 0.0165, holdout 0.0088
+  layer 18->32 epoch 14: train 0.0152, holdout 0.0075
+  layer 18->32 epoch 15: train 0.0140, holdout 0.0064
+  layer 18->32 epoch 16: train 0.0131, holdout 0.0055
+  layer 18->32 epoch 17: train 0.0123, holdout 0.0047
+  layer 18->32 epoch 18: train 0.0116, holdout 0.0041
+  layer 18->32 epoch 19: train 0.0111, holdout 0.0035
+  layer 18->32 epoch 20: train 0.0105, holdout 0.0030
+  layer 18->32 epoch 21: train 0.0101, holdout 0.0026
+  layer 18->32 epoch 22: train 0.0097, holdout 0.0022
+  layer 18->32 epoch 23: train 0.0094, holdout 0.0019
+  layer 18->32 epoch 24: train 0.0091, holdout 0.0016
+  layer 18->32 epoch 25: train 0.0089, holdout 0.0014
+  layer 18->32 epoch 26: train 0.0088, holdout 0.0013
+  layer 18->32 epoch 27: train 0.0086, holdout 0.0012
+  layer 18->32 epoch 28: train 0.0086, holdout 0.0010
+  layer 18->32 epoch 29: train 0.0085, holdout 0.0010
+  layer 18->32 epoch 30: train 0.0085, holdout 0.0009
+  layer 18->32 epoch 31: train 0.0084, holdout 0.0008
+  layer 18->32 epoch 32: train 0.0084, holdout 0.0008
+  layer 18->32 epoch 33: train 0.0083, holdout 0.0008
+  layer 18->32 epoch 34: train 0.0083, holdout 0.0007
+  layer 18->32 epoch 35: train 0.0083, holdout 0.0007
+  layer 18->32 epoch 36: train 0.0083, holdout 0.0007
+  layer 18->32 epoch 37: train 0.0083, holdout 0.0007
+  layer 18->32 epoch 38: train 0.0083, holdout 0.0007
+  layer 18->32 epoch 39: train 0.0083, holdout 0.0007
+  layer 18->32 epoch 40: train 0.0083, holdout 0.0007
+  layer 18->32 epoch 41: train 0.0083, holdout 0.0007
+  layer 18->32 epoch 42: train 0.0082, holdout 0.0006
+  layer 18->32 epoch 43: train 0.0082, holdout 0.0006
+  layer 18->32 epoch 44: train 0.0082, holdout 0.0007
+  layer 18->32 epoch 45: train 0.0082, holdout 0.0006
+  layer 18->32 epoch 46: train 0.0082, holdout 0.0006
+  layer 18->32 epoch 47: train 0.0082, holdout 0.0006
+  layer 18->32 epoch 48: train 0.0082, holdout 0.0006
+  layer 18->32 epoch 49: train 0.0082, holdout 0.0006
+  layer 18->32 epoch 50: train 0.0082, holdout 0.0006
+  layer 32->16 epoch 1: train 0.6467, holdout 0.3583
+  layer 32->16 epoch 2: train 0.2975, holdout 0.2554
+  layer 32->16 epoch 3: train 0.2240, holdout 0.1933
+  layer 32->16 epoch 4: train 0.1777, holdout 0.1612
+  layer 32->16 epoch 5: train 0.1542, holdout 0.1425
+  layer 32->16 epoch 6: train 0.1376, holdout 0.1264
+  layer 32->16 epoch 7: train 0.1227, holdout 0.1119
+  layer 32->16 epoch 8: train 0.1024, holdout 0.0859
+  layer 32->16 epoch 9: train 0.0860, holdout 0.0782
+  layer 32->16 epoch 10: train 0.0788, holdout 0.0706
+  layer 32->16 epoch 11: train 0.0721, holdout 0.0649
+  layer 32->16 epoch 12: train 0.0676, holdout 0.0613
+  layer 32->16 epoch 13: train 0.0647, holdout 0.0588
+  layer 32->16 epoch 14: train 0.0625, holdout 0.0568
+  layer 32->16 epoch 15: train 0.0607, holdout 0.0552
+  layer 32->16 epoch 16: train 0.0592, holdout 0.0539
+  layer 32->16 epoch 17: train 0.0579, holdout 0.0528
+  layer 32->16 epoch 18: train 0.0570, holdout 0.0519
+  layer 32->16 epoch 19: train 0.0562, holdout 0.0512
+  layer 32->16 epoch 20: train 0.0555, holdout 0.0507
+  layer 32->16 epoch 21: train 0.0551, holdout 0.0502
+  layer 32->16 epoch 22: train 0.0546, holdout 0.0499
+  layer 32->16 epoch 23: train 0.0543, holdout 0.0496
+  layer 32->16 epoch 24: train 0.0540, holdout 0.0493
+  layer 32->16 epoch 25: train 0.0538, holdout 0.0491
+  layer 32->16 epoch 26: train 0.0536, holdout 0.0489
+  layer 32->16 epoch 27: train 0.0534, holdout 0.0488
+  layer 32->16 epoch 28: train 0.0533, holdout 0.0486
+  layer 32->16 epoch 29: train 0.0532, holdout 0.0485
+  layer 32->16 epoch 30: train 0.0531, holdout 0.0484
+  layer 32->16 epoch 31: train 0.0530, holdout 0.0483
+  layer 32->16 epoch 32: train 0.0529, holdout 0.0483
+  layer 32->16 epoch 33: train 0.0528, holdout 0.0483
+  layer 32->16 epoch 34: train 0.0528, holdout 0.0481
+  layer 32->16 epoch 35: train 0.0527, holdout 0.0481
+  layer 32->16 epoch 36: train 0.0527, holdout 0.0482
+  layer 32->16 epoch 37: train 0.0527, holdout 0.0481
+  layer 32->16 epoch 38: train 0.0526, holdout 0.0481
+  layer 32->16 epoch 39: train 0.0525, holdout 0.0479
+  layer 32->16 epoch 40: train 0.0494, holdout 0.0411
+  layer 32->16 epoch 41: train 0.0455, holdout 0.0403
+  layer 32->16 epoch 42: train 0.0451, holdout 0.0402
+  layer 32->16 epoch 43: train 0.0450, holdout 0.0400
+  layer 32->16 epoch 44: train 0.0450, holdout 0.0400
+  layer 32->16 epoch 45: train 0.0449, holdout 0.0400
+  layer 32->16 epoch 46: train 0.0449, holdout 0.0400
+  layer 32->16 epoch 47: train 0.0449, holdout 0.0400
+  layer 32->16 epoch 48: train 0.0449, holdout 0.0400
+  layer 32->16 epoch 49: train 0.0449, holdout 0.0400
+  layer 32->16 epoch 50: train 0.0449, holdout 0.0400
+  layer 16->8 epoch 1: train 4.5474, holdout 3.0902
+  layer 16->8 epoch 2: train 1.8127, holdout 0.9104
+  layer 16->8 epoch 3: train 0.6230, holdout 0.5496
+  layer 16->8 epoch 4: train 0.5333, holdout 0.5287
+  layer 16->8 epoch 5: train 0.5104, holdout 0.5012
+  layer 16->8 epoch 6: train 0.4748, holdout 0.4563
+  layer 16->8 epoch 7: train 0.4259, holdout 0.4068
+  layer 16->8 epoch 8: train 0.3854, holdout 0.3745
+  layer 16->8 epoch 9: train 0.3613, holdout 0.3553
+  layer 16->8 epoch 10: train 0.3461, holdout 0.3422
+  layer 16->8 epoch 11: train 0.3353, holdout 0.3327
+  layer 16->8 epoch 12: train 0.3272, holdout 0.3250
+  layer 16->8 epoch 13: train 0.3202, holdout 0.3183
+  layer 16->8 epoch 14: train 0.3139, holdout 0.3118
+  layer 16->8 epoch 15: train 0.3076, holdout 0.3054
+  layer 16->8 epoch 16: train 0.3012, holdout 0.2985
+  layer 16->8 epoch 17: train 0.2943, holdout 0.2914
+  layer 16->8 epoch 18: train 0.2870, holdout 0.2837
+  layer 16->8 epoch 19: train 0.2793, holdout 0.2758
+  layer 16->8 epoch 20: train 0.2716, holdout 0.2678
+  layer 16->8 epoch 21: train 0.2641, holdout 0.2604
+  layer 16->8 epoch 22: train 0.2573, holdout 0.2537
+  layer 16->8 epoch 23: train 0.2513, holdout 0.2479
+  layer 16->8 epoch 24: train 0.2462, holdout 0.2431
+  layer 16->8 epoch 25: train 0.2420, holdout 0.2390
+  layer 16->8 epoch 26: train 0.2385, holdout 0.2356
+  layer 16->8 epoch 27: train 0.2356, holdout 0.2329
+  layer 16->8 epoch 28: train 0.2332, holdout 0.2305
+  layer 16->8 epoch 29: train 0.2310, holdout 0.2283
+  layer 16->8 epoch 30: train 0.2291, holdout 0.2264
+  layer 16->8 epoch 31: train 0.2274, holdout 0.2248
+  layer 16->8 epoch 32: train 0.2258, holdout 0.2231
+  layer 16->8 epoch 33: train 0.2242, holdout 0.2215
+  layer 16->8 epoch 34: train 0.2228, holdout 0.2201
+  layer 16->8 epoch 35: train 0.2214, holdout 0.2187
+  layer 16->8 epoch 36: train 0.2200, holdout 0.2172
+  layer 16->8 epoch 37: train 0.2186, holdout 0.2158
+  layer 16->8 epoch 38: train 0.2172, holdout 0.2144
+  layer 16->8 epoch 39: train 0.2159, holdout 0.2132
+  layer 16->8 epoch 40: train 0.2145, holdout 0.2118
+  layer 16->8 epoch 41: train 0.2132, holdout 0.2105
+  layer 16->8 epoch 42: train 0.2120, holdout 0.2093
+  layer 16->8 epoch 43: train 0.2109, holdout 0.2083
+  layer 16->8 epoch 44: train 0.2097, holdout 0.2073
+  layer 16->8 epoch 45: train 0.2087, holdout 0.2065
+  layer 16->8 epoch 46: train 0.2078, holdout 0.2054
+  layer 16->8 epoch 47: train 0.2069, holdout 0.2046
+  layer 16->8 epoch 48: train 0.2061, holdout 0.2039
+  layer 16->8 epoch 49: train 0.2054, holdout 0.2033
+  layer 16->8 epoch 50: train 0.2048, holdout 0.2027
+  fine-tune epoch 1: train BCE 0.8616, validation PR AUC 0.0102
+  fine-tune epoch 2: train BCE 0.8018, validation PR AUC 0.0109
+  fine-tune epoch 3: train BCE 0.7595, validation PR AUC 0.0119
+  fine-tune epoch 4: train BCE 0.7272, validation PR AUC 0.0134
+  fine-tune epoch 5: train BCE 0.7041, validation PR AUC 0.0153
+  fine-tune epoch 6: train BCE 0.6861, validation PR AUC 0.0172
+  fine-tune epoch 7: train BCE 0.6702, validation PR AUC 0.0188
+  fine-tune epoch 8: train BCE 0.6554, validation PR AUC 0.0198
+  fine-tune epoch 9: train BCE 0.6426, validation PR AUC 0.0204
+  fine-tune epoch 10: train BCE 0.6311, validation PR AUC 0.0207
+  fine-tune epoch 11: train BCE 0.6207, validation PR AUC 0.0208
+  fine-tune epoch 12: train BCE 0.6103, validation PR AUC 0.0207
+  fine-tune epoch 13: train BCE 0.6055, validation PR AUC 0.0208
+  fine-tune epoch 14: train BCE 0.5995, validation PR AUC 0.0207
+  fine-tune epoch 15: train BCE 0.5942, validation PR AUC 0.0206
+  fine-tune epoch 16: train BCE 0.5903, validation PR AUC 0.0206
+  fine-tune epoch 17: train BCE 0.5863, validation PR AUC 0.0205
+  fine-tune epoch 18: train BCE 0.5827, validation PR AUC 0.0205
+  fine-tune epoch 19: train BCE 0.5781, validation PR AUC 0.0206
+  fine-tune epoch 20: train BCE 0.5768, validation PR AUC 0.0206
+  fine-tune epoch 21: train BCE 0.5747, validation PR AUC 0.0206
+C:\Users\yuvra\nsw-bushfire-risk-mapping\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+C:\Users\yuvra\nsw-bushfire-risk-mapping\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+{
+  "seed": 20261117,
+  "rows": 100000,
+  "minutes_total": 0.79,
+  "validation_subset": {
+    "rows": 2000000,
+    "fire_rows": 17149,
+    "fire_rate": 0.0085745,
+    "pr_auc": 0.020768181720631114,
+    "roc_auc": 0.7349647672370143,
+    "brier_calibrated": 0.008447049854313908,
+    "brier_no_skill": 0.00850097794975,
+    "log_loss_calibrated": 0.046246683455541455,
+    "top5pct_recall": 0.1617003906933349,
+    "top5pct_precision": 0.02773
+  }
+}

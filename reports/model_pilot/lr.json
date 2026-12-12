@@ -1,0 +1,53 @@
+{
+  "model": "lr",
+  "params": {
+    "C": "deprecated",
+    "alpha": 1.0,
+    "class_weight": null,
+    "dual": "deprecated",
+    "fit_intercept": true,
+    "intercept_scaling": "deprecated",
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "rows": 100000,
+  "fire_rows": 43913,
+  "fit_minutes": 0.0,
+  "validation_subset": {
+    "rows": 2000000,
+    "fire_rows": 17149,
+    "fire_rate": 0.0085745,
+    "pr_auc": 0.02172930429526134,
+    "roc_auc": 0.7425822450298962,
+    "brier_calibrated": 0.008440972006248586,
+    "brier_no_skill": 0.00850097794975,
+    "log_loss_calibrated": 0.04611275158142652,
+    "top5pct_recall": 0.16852294594436992,
+    "top5pct_precision": 0.0289
+  },
+  "coefficients": {
+    "max_temp_prev": 1.8827999830245972,
+    "min_temp_prev": -0.03840000182390213,
+    "rain_prev": -0.018400000408291817,
+    "rain_7d": 0.06469999998807907,
+    "rain_30d": -0.1867000013589859,
+    "dry_days": -0.07320000231266022,
+    "vp_prev": -0.21389999985694885,
+    "vpd_prev": -1.4643000364303589,
+    "wind_prev": -0.20600000023841858,
+    "pv": 2.888000011444092,
+    "npv": 1.7460999488830566,
+    "bare_soil": 6.987800121307373,
+    "total_cover": 5.595600128173828,
+    "elevation": 0.32030001282691956,
+    "slope_mean": -2.3643999099731445,
+    "slope_p90": 0.6122999787330627,
+    "aspect_sin": -0.12070000171661377,
+    "aspect_cos": 0.02630000002682209
+  }
+}

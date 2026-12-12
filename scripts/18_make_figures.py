@@ -348,7 +348,7 @@ def output_images():
     counts["rows"] = counts["rows"].map(lambda v: f"{v:,}")
     counts["burned"] = counts["burned"].map(lambda v: f"{v:,}")
     counts = counts.reset_index().rename(columns={"partition": "Partition", "rows": "Rows", "burned": "Burned rows"})
-    counts["Definition"] = ["2002-2008, blocks not held out", "2010-2013, all cells", "2015-2017, held-out blocks only", "test period outside held-out blocks, or held-out blocks in 2002-2013"]
+    counts["Definition"] = ["2002-2008, blocks not held out", "2010-2013, blocks not held out", "2015-2017, held-out blocks only", "test period outside held-out blocks, or held-out blocks in 2002-2013"]
     table_image(counts, "Train / validation / test partitions of the pixel-day table", OUT / "14_partitions.png", col_width=2.2)
 
     sample = pd.read_parquet(PROCESSED / "sample" / "sample_1000000.parquet", columns=["year", "burned", "sample_weight"])
@@ -375,9 +375,53 @@ def output_images():
     table_image(sources.rename(columns={src_col: "Source", "files": "Files", "gb": "Size (GB)"}), "Step 2: downloaded source files (each with a SHA-256 checksum)", OUT / "16_downloads.png", col_width=2.5)
 
 
+def pilot_images():
+    """Training curves and results of the model pilot (execution protocol step 1), when it has been run."""
+    pilot = OUTPUTS / "models" / "pilot"
+    sae_file, lr_file = pilot / "sae_seed20261117.json", pilot / "lr.json"
+    if not (sae_file.exists() and lr_file.exists()):
+        return
+    sae, lr = json.loads(sae_file.read_text()), json.loads(lr_file.read_text())
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.8), dpi=DPI)
+    for layer in sae["pretraining"]["layers"]:
+        h = pd.DataFrame(layer["history"])
+        axes[0].plot(h["epoch"], h["holdout_mse"], label=f"layer {layer['layer']}")
+    axes[0].set_yscale("log")
+    axes[0].set_xlabel("epoch")
+    axes[0].set_ylabel("reconstruction MSE on 10% hold-out (log)")
+    axes[0].set_title("Pretraining: all three layers reached the 50-epoch cap")
+    axes[0].legend()
+    h = pd.DataFrame(sae["finetuning"]["history"])
+    axes[1].plot(h["epoch"], h["validation_pr_auc"], color="#e6550d", marker="o", ms=3, label="autoencoder")
+    axes[1].axhline(lr["validation_subset"]["pr_auc"], color="#2f4b7c", ls="--", label="logistic regression")
+    axes[1].axhline(lr["validation_subset"]["fire_rate"], color="#999999", ls=":", label="no skill (fire rate)")
+    best = sae["finetuning"]["best_epoch"]
+    axes[1].axvline(best, color="#cccccc", lw=0.8)
+    axes[1].set_xlabel("epoch")
+    axes[1].set_ylabel("PR AUC, 2M-row validation subset")
+    axes[1].set_title(f"Fine-tuning: best at epoch {best}, stopped at epoch {sae['finetuning']['epochs_run']}")
+    axes[1].legend()
+    fig.suptitle("Pilot run: stacked autoencoder on 100,000 training rows (seed 20261117)", fontsize=12, weight="bold")
+    fig.tight_layout()
+    fig.savefig(OUT / "17_pilot_training_curves.png", bbox_inches="tight")
+    plt.close(fig)
+
+    rows = []
+    for name, r, minutes in (("Stacked autoencoder 18-32-16-8", sae, sae["minutes_total"]), ("Logistic regression", lr, lr["fit_minutes"])):
+        v = r["validation_subset"]
+        rows.append([name, f"{v['pr_auc']:.4f}", f"{v['roc_auc']:.3f}", f"{v['brier_calibrated']:.5f}", f"{v['top5pct_recall'] * 100:.1f}%", f"{minutes:.2f}"])
+    v = lr["validation_subset"]
+    rows.append(["No skill (reference)", f"{v['fire_rate']:.4f}", "0.500", f"{v['brier_no_skill']:.5f}", "5.0%", ""])
+    frame = pd.DataFrame(rows, columns=["Model", "PR AUC", "ROC AUC", "Brier (calibrated)", "Recall in top 5%", "Minutes"])
+    table_image(frame, "Pilot results on the 2,000,000-row validation subset (17,149 fires)", OUT / "18_pilot_results.png", col_width=2,
+                note="Trained on 100,000 rows of the 1 million row sample. Brier score after Platt scaling, cross-fitted over two halves.")
+
+
 def main():
     run_images()
     output_images()
+    pilot_images()
     for folder in (RUNS, OUT):
         print(folder, len(list(folder.glob("*.png"))), "images")
 

@@ -25,6 +25,12 @@ python -m venv .venv
 
 macOS or Linux: the same, with `.venv/bin/python` in place of `.venv\Scripts\python`.
 
+PyTorch is used only by the model stage (`scripts/19_train_sae.py`). The pinned version is the CPU build; to install that build rather than a larger GPU build, run this first:
+
+```bash
+.venv\Scripts\python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+```
+
 ## 3. Run everything
 
 ```bash
@@ -78,3 +84,12 @@ print(sample["burned"].value_counts())   # 559,627 unburned, 440,373 fire
 ```
 
 Use the `sample_weight` column to recover population rates; the weighted fire rate is 0.75%.
+
+## Model pilot
+
+```bash
+.venv\Scripts\python scripts_train_baselines.py --tag pilot --rows 100000 --models lr
+.venv\Scripts\python scripts9_train_sae.py --tag pilot --rows 100000 --seeds 20261117
+```
+
+The first run builds the 2,000,000-row validation subset (`data/processed/model/`, about 30 seconds). Results go to `outputs/models/pilot/`; copies of the pilot's results are in `reports/model_pilot/`.

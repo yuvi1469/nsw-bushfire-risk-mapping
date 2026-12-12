@@ -1,0 +1,20 @@
+{
+  "rows": 2000000,
+  "population_rows": 27828643,
+  "rows_by_year": {
+    "2010": 56565,
+    "2011": 665914,
+    "2012": 667906,
+    "2013": 609615
+  },
+  "population_by_year": {
+    "2010": 787059,
+    "2011": 9265738,
+    "2012": 9293462,
+    "2013": 8482384
+  },
+  "fire_rows": 17149,
+  "fire_rate": 0.0085745,
+  "population_fire_rate_note": "validation partition: 236,115 of 27,828,643 rows burned (0.848%)",
+  "seed": 20261117
+}
