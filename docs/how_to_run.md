@@ -88,8 +88,8 @@ Use the `sample_weight` column to recover population rates; the weighted fire ra
 ## Model pilot
 
 ```bash
-.venv\Scripts\python scripts_train_baselines.py --tag pilot --rows 100000 --models lr
-.venv\Scripts\python scripts9_train_sae.py --tag pilot --rows 100000 --seeds 20261117
+.venv\Scripts\python scripts\20_train_baselines.py --tag pilot --rows 100000 --models lr
+.venv\Scripts\python scripts\19_train_sae.py --tag pilot --rows 100000 --seeds 20261117
 ```
 
 The first run builds the 2,000,000-row validation subset (`data/processed/model/`, about 30 seconds). Results go to `outputs/models/pilot/`; copies of the pilot's results are in `reports/model_pilot/`.
